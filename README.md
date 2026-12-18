@@ -1,29 +1,30 @@
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/7bb1e704-6026-48f9-8435-2f4d40101348" width="70" align="right" alt="">
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/76036311-c8ea-4247-8bf8-a7077623036c" width="55" align="left" alt="">
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=700&size=32&duration=3000&pause=1500&color=58A6FF&center=true&vCenter=true&width=460&lines=%E5%A4%A7%E5%AE%B6%E5%A5%BD%EF%BC%81%E6%88%91%E5%8F%AB%E5%AE%89%E6%96%87%E7%90%86;%E5%BE%88%E9%AB%98%E5%85%B4%E8%AE%A4%E8%AF%86%E4%BD%A0%EF%BC%81" alt="大家好！我叫安文理">
-</p>
-
-<p align="center">
-  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/42077049-1939-493e-9a19-47ca5db36643" width="280" alt="">
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=700&size=32&duration=3000&pause=1500&color=58A6FF&center=true&vCenter=true&width=400&lines=%E5%A4%A7%E5%AE%B6%E5%A5%BD%EF%BC%81%E6%88%91%E5%8F%AB%E5%AE%89%E6%96%87%E7%90%86;%E5%BE%88%E9%AB%98%E5%85%B4%E8%AE%A4%E8%AF%86%E4%BD%A0%EF%BC%81" alt="大家好！我叫安文理">
+  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/7bb1e704-6026-48f9-8435-2f4d40101348" width="60" alt="">
 </p>
 
 <p align="center">
   <img src="https://media.tenor.com/jrh63sgGLBwAAAAj/one-piece-pixel.gif" height="150" alt="">
 </p>
 
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/76036311-c8ea-4247-8bf8-a7077623036c" width="55" align="left" alt="">
+
 <h3 align="center">联系我</h3>
 
 <p align="center">
   <a href="mailto:ingvanly168@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://t.me/Ingvanly"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://wa.link/wmwzt2"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
   <a href="https://www.linkedin.com/in/ing-vanly-8802392b8"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.facebook.com/share/1CRxHwT6TT/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+  <br>
+  <a href="https://www.instagram.com/ingvanly8feb"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://x.com/ingvanly168"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
   <a href="https://youtube.com/@ingvanly"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://xhslink.com/m/8bFhr3jB5Pa"><img src="https://img.shields.io/badge/XiaoHongShu-FF2442?style=for-the-badge&logo=xiaohongshu&logoColor=white" alt="XiaoHongShu"></a>
 </p>
 
-<br>
+<br clear="left">
 
 <p align="center">
   <img src="https://media.tenor.com/NumM1lscRoIAAAAj/luffy.gif" height="70" alt="">
