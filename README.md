@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=700&size=32&duration=3000&pause=1500&color=58A6FF&center=true&vCenter=true&width=400&lines=%E5%A4%A7%E5%AE%B6%E5%A5%BD%EF%BC%81%E6%88%91%E5%8F%AB%E5%AE%89%E6%96%87%E7%90%86;%E5%BE%88%E9%AB%98%E5%85%B4%E8%AE%A4%E8%AF%86%E4%BD%A0%EF%BC%81" alt="大家好！我叫安文理">
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=700&size=32&duration=3000&pause=1500&color=58A6FF&center=true&vCenter=true&width=310&lines=%E5%A4%A7%E5%AE%B6%E5%A5%BD%EF%BC%81%E6%88%91%E5%8F%AB%E5%AE%89%E6%96%87%E7%90%86;%E5%BE%88%E9%AB%98%E5%85%B4%E8%AE%A4%E8%AF%86%E4%BD%A0%EF%BC%81" alt="大家好！我叫安文理">
   <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/7bb1e704-6026-48f9-8435-2f4d40101348" width="60" alt="">
 </p>
 
