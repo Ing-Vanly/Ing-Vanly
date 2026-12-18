@@ -2,7 +2,7 @@
 <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/76036311-c8ea-4247-8bf8-a7077623036c" width="55" align="left" alt="">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1500&color=58A6FF&center=true&vCenter=true&width=460&lines=Hi%2C+I%27m+Ing+Vanly;Nice+to+meet+you!" alt="Hi, I'm Ing Vanly">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1500&color=58A6FF&center=true&vCenter=true&width=500&lines=Hi%2C+I%27m+Ing+Vanly;Setting+sail+on+new+code...;Nice+to+meet+you!" alt="Hi, I'm Ing Vanly">
 </p>
 
 <p align="center">
@@ -19,4 +19,12 @@
   <a href="https://www.linkedin.com/in/ing-vanly-8802392b8"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.facebook.com/share/1CRxHwT6TT/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
   <a href="https://youtube.com/@ingvanly"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+</p>
+
+<p align="center">
+  <img src="https://media.tenor.com/wOckV-Z8ZB0AAAAj/one-piece-pixel.gif" height="60" alt="">
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://media.tenor.com/Du4DUU1_wGUAAAAj/one-piece-pixel.gif" height="90" alt="">
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://media.tenor.com/ttMsN_OQVv0AAAAj/luffy-gear-5.gif" height="90" alt="">
 </p>
