@@ -34,4 +34,3 @@
   &nbsp;
   <img src="https://media.tenor.com/Du4DUU1_wGUAAAAj/one-piece-pixel.gif" height="170" alt="">
 </p>
-https://www.tiktok.com/@ingvanly
