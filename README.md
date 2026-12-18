@@ -33,7 +33,7 @@
 <br>
 
 <p align="center">
-  <img src="https://media.tenor.com/NumM1lscRoIAAAAj/luffy.gif" height="90" alt="">
+  <img src="https://media.tenor.com/NumM1lscRoIAAAAj/luffy.gif" height="58" alt="">
   &emsp;&emsp;&emsp;
   <img src="https://media.tenor.com/wOckV-Z8ZB0AAAAj/one-piece-pixel.gif" height="200" alt="">
   &emsp;&emsp;&emsp;
