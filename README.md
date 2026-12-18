@@ -22,9 +22,10 @@
 </p>
 
 <p align="center">
-  <img src="https://media.tenor.com/wOckV-Z8ZB0AAAAj/one-piece-pixel.gif" height="60" alt="">
+  <img src="https://media.tenor.com/wOckV-Z8ZB0AAAAj/one-piece-pixel.gif" height="120" alt="">
   &nbsp;&nbsp;&nbsp;
-  <img src="https://media.tenor.com/Du4DUU1_wGUAAAAj/one-piece-pixel.gif" height="90" alt="">
+  <img src="https://media.tenor.com/Du4DUU1_wGUAAAAj/one-piece-pixel.gif" height="140" alt="">
   &nbsp;&nbsp;&nbsp;
   <img src="https://media.tenor.com/ttMsN_OQVv0AAAAj/luffy-gear-5.gif" height="90" alt="">
 </p>
+
