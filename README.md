@@ -1,14 +1,12 @@
-<h1 align="center">
-  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/76036311-c8ea-4247-8bf8-a7077623036c" width="45" alt="cat"> Hi, I'm Ing Vanly <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/7bb1e704-6026-48f9-8435-2f4d40101348" width="45" alt="wave">
-</h1>
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/7bb1e704-6026-48f9-8435-2f4d40101348" width="70" align="right" alt="">
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/76036311-c8ea-4247-8bf8-a7077623036c" width="55" align="left" alt="">
 
 <p align="center">
-  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/42077049-1939-493e-9a19-47ca5db36643" width="280" alt="coding cat">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1500&color=58A6FF&center=true&vCenter=true&width=460&lines=Hi%2C+I%27m+Ing+Vanly;Nice+to+meet+you!" alt="Hi, I'm Ing Vanly">
 </p>
 
 <p align="center">
-  Web Application Developer building reliable, scalable, and user-friendly web apps.<br>
-  I work across frontend, backend, and cloud, and I'm always learning something new.
+  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/42077049-1939-493e-9a19-47ca5db36643" width="280" alt="">
 </p>
 
 <h3 align="center">Let's Connect</h3>
