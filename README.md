@@ -33,7 +33,9 @@
 <br>
 
 <p align="center">
-  <img src="https://media.tenor.com/wOckV-Z8ZB0AAAAj/one-piece-pixel.gif" height="110" align="left" alt="">
-  <img src="https://media.tenor.com/NumM1lscRoIAAAAj/luffy.gif" height="80" align="right" alt="">
-  <img src="https://media.tenor.com/Du4DUU1_wGUAAAAj/one-piece-pixel.gif" height="130" alt="">
+  <img src="https://media.tenor.com/NumM1lscRoIAAAAj/luffy.gif" height="90" alt="">
+  &emsp;&emsp;&emsp;
+  <img src="https://media.tenor.com/wOckV-Z8ZB0AAAAj/one-piece-pixel.gif" height="200" alt="">
+  &emsp;&emsp;&emsp;
+  <img src="https://media.tenor.com/Du4DUU1_wGUAAAAj/one-piece-pixel.gif" height="230" alt="">
 </p>
