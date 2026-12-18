@@ -9,7 +9,9 @@
   <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/42077049-1939-493e-9a19-47ca5db36643" width="280" alt="">
 </p>
 
-<h3 align="center">Let's Connect</h3>
+<h3 align="center">
+  <img src="https://media.tenor.com/NumM1lscRoIAAAAj/luffy.gif" width="70" alt=""> Let's Connect
+</h3>
 
 <p align="center">
   <a href="mailto:ingvanly168@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
