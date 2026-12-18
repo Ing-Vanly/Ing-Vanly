@@ -9,16 +9,9 @@
   <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/42077049-1939-493e-9a19-47ca5db36643" width="280" alt="">
 </p>
 
-<img src="https://media.tenor.com/ttMsN_OQVv0AAAAj/luffy-gear-5.gif" width="130" align="right" alt="">
-
-### About Me
-
-- 💻 I build web and mobile apps, from idea to launch
-- 🎨 I care about clean code and simple, friendly design
-- 🌱 Always learning and trying new things
-- 🏴‍☠️ One Piece fan, still chasing my own One Piece
-
-<br clear="right">
+<p align="center">
+  <img src="https://media.tenor.com/jrh63sgGLBwAAAAj/one-piece-pixel.gif" height="150" alt="">
+</p>
 
 <h3 align="center">Let's Connect</h3>
 
@@ -33,9 +26,9 @@
 <br>
 
 <p align="center">
-  <img src="https://media.tenor.com/NumM1lscRoIAAAAj/luffy.gif" height="58" alt="">
-  &emsp;&emsp;&emsp;
-  <img src="https://media.tenor.com/wOckV-Z8ZB0AAAAj/one-piece-pixel.gif" height="200" alt="">
-  &emsp;&emsp;&emsp;
-  <img src="https://media.tenor.com/Du4DUU1_wGUAAAAj/one-piece-pixel.gif" height="230" alt="">
+  <img src="https://media.tenor.com/NumM1lscRoIAAAAj/luffy.gif" height="70" alt="">
+  &emsp;&emsp;
+  <img src="https://media.tenor.com/ttMsN_OQVv0AAAAj/luffy-gear-5.gif" height="100" alt="">
+  &emsp;&emsp;
+  <img src="https://media.tenor.com/BocFr2rC0PoAAAAj/one-piece-pixel.gif" height="100" alt="">
 </p>
