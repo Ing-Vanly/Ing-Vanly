@@ -2,7 +2,7 @@
 <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/76036311-c8ea-4247-8bf8-a7077623036c" width="55" align="left" alt="">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1500&color=58A6FF&center=true&vCenter=true&width=500&lines=Hi%2C+I%27m+Ing+Vanly;Setting+sail+on+new+code...;Nice+to+meet+you!" alt="Hi, I'm Ing Vanly">
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=700&size=32&duration=3000&pause=1500&color=58A6FF&center=true&vCenter=true&width=460&lines=%E5%A4%A7%E5%AE%B6%E5%A5%BD%EF%BC%81%E6%88%91%E5%8F%AB%E5%AE%89%E6%96%87%E7%90%86;%E5%BE%88%E9%AB%98%E5%85%B4%E8%AE%A4%E8%AF%86%E4%BD%A0%EF%BC%81" alt="大家好！我叫安文理">
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
   <img src="https://media.tenor.com/jrh63sgGLBwAAAAj/one-piece-pixel.gif" height="150" alt="">
 </p>
 
-<h3 align="center">Let's Connect</h3>
+<h3 align="center">联系我</h3>
 
 <p align="center">
   <a href="mailto:ingvanly168@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
