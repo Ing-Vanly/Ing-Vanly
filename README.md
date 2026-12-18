@@ -1,5 +1,9 @@
 # Hi, I'm Ing Vanly 👋
 
+<p align="center">
+  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/3b4607a1-1cc6-41f1-926f-892ae880e7a5" width="380" alt="Happy coder">
+</p>
+
 Web Application Developer building reliable, scalable, and user-friendly web apps.
 I work across frontend, backend, and cloud, and I'm always learning something new.
 
