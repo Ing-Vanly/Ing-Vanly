@@ -5,7 +5,6 @@
 </p>
 
 <p align="center"> 
-  
   <img src="https://media.tenor.com/jrh63sgGLBwAAAAj/one-piece-pixel.gif" height="150" alt="">
 </p>
 
