@@ -1,0 +1,40 @@
+name: Update greeting
+
+on:
+  schedule:
+    # Times are UTC. Cambodia is UTC+7.
+    - cron: "7 22 * * *" # 05:07 morning
+    - cron: "7 5 * * *"  # 12:07 afternoon
+    - cron: "7 10 * * *" # 17:07 evening
+    - cron: "7 14 * * *" # 21:07 night
+  push:
+    paths:
+      - ".github/workflows/greeting.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set greeting for the time of day
+        run: |
+          HOUR=$(TZ=Asia/Phnom_Penh date +%-H)
+          if   [ "$HOUR" -ge 5 ]  && [ "$HOUR" -lt 12 ]; then PART=morning
+          elif [ "$HOUR" -ge 12 ] && [ "$HOUR" -lt 17 ]; then PART=afternoon
+          elif [ "$HOUR" -ge 17 ] && [ "$HOUR" -lt 21 ]; then PART=evening
+          else PART=night
+          fi
+          sed -i -E "/GREETING:START/,/GREETING:END/ s/Good([+ ])(morning|afternoon|evening|night)/Good\1$PART/g" README.md
+
+      - name: Commit if changed
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update greeting"
+          git push
